@@ -86,9 +86,9 @@ PDF → PNG图片 → Vision大模型 → Markdown → 标题感知分块 → Em
 
 ## 关于 Neumina
 
-Neumina 是一家专注于女性健康科技的创新公司，致力于通过AI技术为女性提供循证、个性化、安全的健康管理服务。
+Neumina 是一家专注于健康科技的创新公司，致力于通过AI技术为大众提供循证、个性化、安全的健康管理服务。灵芝（Lingzhi）Agent 是我们为围绝经期女性打造的智能健康助手项目。
 
-**注意**：本仓库仅包含技术文档，不包含核心代码实现。
+**注意**：本仓库仅包含灵芝 Agent 项目的技术文档，不包含核心代码实现。
 
 ---
 
@@ -145,6 +145,6 @@ Under the following terms:
 
 ## About Neumina
 
-Neumina is a women's health technology company dedicated to providing evidence-based, personalized, and safe health management services through AI technology.
+Neumina is a health technology company dedicated to providing evidence-based, personalized, and safe health management services through AI technology. The Lingzhi Agent is our intelligent health assistant project designed for perimenopausal women.
 
 **Note**: This repository contains only technical documentation, not core implementation code.
